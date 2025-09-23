@@ -1,1 +1,48 @@
-/* You can add global styles to this file, and also import other style files */
+.popup-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050;
+}
+
+.popup-container {
+  background: #fff;
+  width: 600px;
+  max-width: 95%;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.popup-header {
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.popup-header h5 {
+  margin: 0;
+  font-weight: bold;
+  color: green;
+}
+
+.popup-body {
+  padding: 15px;
+}
+
+.popup-footer{
+  padding: 10px 15px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  gap: 0.5em;
+}

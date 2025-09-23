@@ -1,0 +1,19 @@
+
+.navbar .nav-link.active, .navbar .nav-link:hover { color:#0d6efd; }
+
+@media (min-width: 992px) {
+  .nav-item.dropdown:hover > .dropdown-menu {
+    display: block;
+  }
+}
+
+.dropdown-menu { min-width: 18rem; }
+.dropdown-item { font-weight: 700; text-transform: uppercase; }
+.dropdown-item.active, .dropdown-item:active, .dropdown-item:hover {
+  background: #e9f5ee;  /* nhẹ, không quá gắt */
+}
+.bg-brand { background:#1e8e3e; }  /* header xanh trong dropdown */
+
+
+.title-bar { background:#0d6426; color:#fff; padding:.85rem 0; }
+.title { font-weight:800; text-transform:uppercase; letter-spacing:.5px; }

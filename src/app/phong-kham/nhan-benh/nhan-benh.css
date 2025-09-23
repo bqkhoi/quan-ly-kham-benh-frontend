@@ -1,0 +1,19 @@
+.form-main-label {
+    margin-bottom: 0;
+    min-width: 110px;
+    margin-right: 10px;
+}
+
+.form-label {
+    margin-bottom: 0;
+}
+
+input[type="radio"] {
+  transform: scale(1.4);
+}
+
+.div-one-line {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem; /* 8px nếu 1rem = 16px */
+}
